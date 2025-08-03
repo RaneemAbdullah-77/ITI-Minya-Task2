@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <link rel="stylesheet" href="style.css">
+      
+    <link rel="icon" href="Images/tasks.png">
+    <title>To do list</title>
+</head>
+
+<body>
+    
+    <nav>
+        <img src="Images/tasks.png" alt="To Do List">
+        <h1>To Do List</h1>
+    </nav>
+    <div class="container">
+    <section class="Add">  <!--input-wrapper-->
+    <input type="text" id="taskInput" placeholder="Add your new Task.">
+    <button onclick="addTask()">+</button>
+</section>
+<h3>To Do</h3>
+<ul id="todoList" class="task-list"></ul>
+<hr><hr>
+<h3>Finished</h3>
+<ul id="finishedList" class="task-list"></ul>
+</div>
+<script src="script.js"></script>  
+
+</body>
+
+</html>

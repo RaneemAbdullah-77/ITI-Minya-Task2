@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+nav{
+    display:flex;
+    background-color: rgb(243, 146, 216);
+    padding:10px;
+    font-size:0.8em;
+    padding-left:40px;
+}
+nav h1{
+    align-self:center;
+}
+nav img{
+    align-self: center;
+    width:40px;
+}
+.Add{
+    display:flex;
+    justify-content: center;
+    padding-top:20px;
+}
+.Add input{
+    padding:10px;
+    padding-right:120px;
+    border-radius:25px;
+    border:5px solid rgb(243, 146, 216);
+    
+}
+.Add button{
+    border: solid rgb(243, 146, 216);
+    font-size:25px;
+    border-radius:50%;
+    width: 38px;
+    height: 38px;
+    color:rgb(243, 146, 216);
+    background-color:white;
+    position:absolute;
+    margin-left:280px;
+    align-self:center;
+    cursor:pointer;
+}
+.Add button:hover{
+    color:white;
+    background-color:rgb(243, 146, 216); 
+}
+h3{
+    font-size:30px;
+    padding:60px;
+}
+.task-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f1f1f1;
+    margin: 10px 0;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.task-list button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.edit-btn 
+{ background-color: #ffc107; }
+.delete-btn 
+    { background-color: #dc3545; color: white; }
+.done-btn { background-color: #007bff; color: white; }
